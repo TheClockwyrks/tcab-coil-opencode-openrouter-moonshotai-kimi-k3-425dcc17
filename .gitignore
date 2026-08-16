@@ -13,3 +13,6 @@ playwright-report/
 
 # Logs.
 *.log
+
+# Asset-generation scratch (intermediate action logs/previews).
+tools/.scratch/
